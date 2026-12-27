@@ -5,7 +5,7 @@
 
     <application
         android:allowBackup="true"
-        android:label="SAMARA"
+        android:label="SAMARA"android:icon="@drawable/samara_icon"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
         <meta-data
