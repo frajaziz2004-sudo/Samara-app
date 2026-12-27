@@ -7,14 +7,14 @@
 
     <application
         android:allowBackup="true"
-        android:label="SAMARA"
+        android:label="اسم_تطبيقك"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.DeviceDefault.NoActionBar"
         tools:targetApi="31">
 
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-9801000000000000~0000000000" />
+            android:value="ca-app-pub-XXXXXXXXXXXXXXXX~YYYYYYYYYY" />
 
         <activity
             android:name=".MainActivity"
