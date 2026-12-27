@@ -8,9 +8,8 @@
     <application
         android:allowBackup="true"
         android:label="SAMARA"
-        android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.AppCompat.DayNight.NoActionBar"
+        android:theme="@android:style/Theme.DeviceDefault.NoActionBar"
         tools:targetApi="31">
 
         <meta-data
@@ -28,3 +27,4 @@
 
     </application>
 </manifest>
+
