@@ -15,6 +15,17 @@
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
             android:value="ca-app-pub-XXXXXXXXXXXXXXXX~YYYYYYYYYY" />
+<uses-permission android:name="android.permission.INTERNET" />
+
+<application
+    ...
+    android:label="@string/app_name">
+
+    <meta-data
+        android:name="com.google.android.gms.ads.APPLICATION_ID"
+        android:value="ca-app-pub-9801779804834504~1280269838" />
+
+</application>
 
         <activity
             android:name=".MainActivity"
